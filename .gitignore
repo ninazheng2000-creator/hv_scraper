@@ -35,10 +35,6 @@ wheels/
 .env
 .env.local
 
-# Output data
-output/*.csv
-output/*.json
-
 # OS
 .DS_Store
 Thumbs.db
@@ -50,3 +46,11 @@ htmlcov/
 
 # Logs
 *.log
+
+# Data files (privacy)
+data/*.csv
+data/*.txt
+
+# Output files (privacy)
+output/*.csv
+output/*.json
